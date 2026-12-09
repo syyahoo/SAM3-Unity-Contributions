@@ -1,195 +1,10 @@
 {
   "original_repository": "Voxel-Drone/StrikerPC",
   "source_commit": "c4d13319f6a82ce0c4b92bbf1358c4e314eb592c",
-  "snapshot_kind": "Selected source files; no original Git history, binary assets, scenes, prefabs or project settings",
+  "snapshot_kind": "Selected Unity client source files from the SAM3 team project",
   "owner": "syyahoo",
-  "selection_basis": "GitHub linked author syyahoo in all 296 default-branch commits",
+  "selection_basis": "Unity client source excerpt for project context. See README for the documented contribution and device validation scope. Path inclusion and commit metadata do not establish individual authorship.",
   "files": [
-    {
-      "path": "Gateway/control_protocol.py",
-      "source_blob_sha": "76fae46a56464daca91a5618e95dc5030b551eff",
-      "published_sha256": "f2013a9bf32383df39d9f9723efd8b5bb481125c2e12d1691fc6246c9a54ce4b"
-    },
-    {
-      "path": "Gateway/debug_subtitle_sender.py",
-      "source_blob_sha": "db53e0ad6c56bfb0fb8d11896a3bbaf7e2aee8be",
-      "published_sha256": "98e17c78b1530dd0b8a851c48eacffd6156bdd350bb05cfaee3fced0948227d0"
-    },
-    {
-      "path": "Gateway/depth_distance_protocol.py",
-      "source_blob_sha": "15cd4eae3f2a0f43ca56f933b505aabd2dbf7de5",
-      "published_sha256": "01653c8a19671dd6283ac1392b6af7430fd5162f8c2fa8ce43d21546be865989"
-    },
-    {
-      "path": "Gateway/depth_distance_runtime.py",
-      "source_blob_sha": "194ecbfc7363e673468c7dbeb1f9504c515aa5d1",
-      "published_sha256": "59205b811f26400f357479f0ed42affb4c868d15f793cd11c771d95df094832b"
-    },
-    {
-      "path": "Gateway/depth_distance_setup.py",
-      "source_blob_sha": "821b8e6eebc2ac2ea235d91f352ce62c3a3975a1",
-      "published_sha256": "9d692dc50db5f640677b66a9982e69d2e0788b00fb39d4a58117cee7091325bc"
-    },
-    {
-      "path": "Gateway/desktop_control_input.py",
-      "source_blob_sha": "c7e18a558b5f67fbb0f5d4f7fb9831e2cb5b1fb3",
-      "published_sha256": "2e96d1ac773ba589fca63d488c7c449d2e78770b14fef42adeab9585cb489be2"
-    },
-    {
-      "path": "Gateway/desktop_telemetry.py",
-      "source_blob_sha": "3e6ebccaa10ecfd9ebdf3f82a76007cf1bf80fb9",
-      "published_sha256": "71ef3a4c739e2d24aeced4602774e4870c00e1677242ac156fa38bfdfa2c654c"
-    },
-    {
-      "path": "Gateway/flight_safety_gateway.py",
-      "source_blob_sha": "7b2c95f89bfde021b3ca4be00e6989a4fabe8922",
-      "published_sha256": "0514b1dff470e8c663cf086cbff5114daf473b4e288887ae927fd2bdfeb0e5d0"
-    },
-    {
-      "path": "Gateway/image_hover_runtime.py",
-      "source_blob_sha": "e539678e34f50fbf68b583580a18624e234ea89b",
-      "published_sha256": "1c72b79aa064d571f6dcbedd010742af7a123f293e7eea05dfb02d329006b8ea"
-    },
-    {
-      "path": "Gateway/hover_hold.py",
-      "source_blob_sha": "fe61a47dd48af48910fe6eb0faad687de33ac49d",
-      "published_sha256": "e44abd06926158ebe24dc1285555c71ba15c467a509631680ab94a14a23bb48d"
-    },
-    {
-      "path": "Gateway/drone_position_sync.py",
-      "source_blob_sha": "276fbc87c0a060658f67d1f675082716841a54ee",
-      "published_sha256": "8b855d7b3a390efd14c3b579e8eb15adf09fd0c3033f471754446e081db9b760"
-    },
-    {
-      "path": "Gateway/livekit_video_runtime.py",
-      "source_blob_sha": "0bc037389642d03471619eb80ffde52e4fb07025",
-      "published_sha256": "bd65d64de66254f61cd815f08edb0b2c51d2b77f1d3d451d34d770c9e1db9fef"
-    },
-    {
-      "path": "Gateway/import_venue_visual_map.py",
-      "source_blob_sha": "2ea6d4d7203974d25409a30d6a8b76fc9265f50a",
-      "published_sha256": "86249afff7856a96a0cd9dbb88f1c72f73711425da8b4f620a41e47b67a01d39"
-    },
-    {
-      "path": "Gateway/mission_command_center_runtime.py",
-      "source_blob_sha": "579a80393f256d1b35df320846535c00cec23d7d",
-      "published_sha256": "5d45019afdc7d75a45463349c74b45c5186076184eb174c0bde40242e4e8951c"
-    },
-    {
-      "path": "Gateway/map_coordinates.py",
-      "source_blob_sha": "13d17793fb7b04ab96d877acb3e2ae5f743d89ec",
-      "published_sha256": "39075cee8dcac8758d510984c007514eb6bda62e0402474dce28aefd0b6973ff"
-    },
-    {
-      "path": "Gateway/mission_data_bridge.py",
-      "source_blob_sha": "bf5a240ca6b67f82b50ab190a948091009f6df85",
-      "published_sha256": "7f05ba670d4bbfc374ab6f8d266979c949dd5b7184b36a88274fb17d36bf2230"
-    },
-    {
-      "path": "Gateway/pilot_shared_control.py",
-      "source_blob_sha": "ce7f0f3d9ca43eb9dba0fca4f268ff884bac468c",
-      "published_sha256": "a5987d03c2f77573e6021d9839c682fcf0b6de64bae7328418083bf452415f45"
-    },
-    {
-      "path": "Gateway/operation_gateway.py",
-      "source_blob_sha": "2c72313855ae28a93661292c21fb02dbbadcf191",
-      "published_sha256": "3bbd507bab564e0b170425f1ba73139984325ae879e11e36159721e243a36023"
-    },
-    {
-      "path": "Gateway/pilot_shared_frame.py",
-      "source_blob_sha": "1868e61ae5d4a7afc6335d27d36f257581fc7c1a",
-      "published_sha256": "a436d80cba5ea5348c255db239b9d6a4ac12e2edf8b449754e3b4d1903de5d27"
-    },
-    {
-      "path": "Gateway/mission_platform_runtime.py",
-      "source_blob_sha": "018f549fb7507b20d5d469a972e54bc7a1fc66d0",
-      "published_sha256": "aa9ab50257492794cb077a5def3dafbd28284f9db9051dad94f2d57146c7cf2d"
-    },
-    {
-      "path": "Gateway/pose_protocol.py",
-      "source_blob_sha": "884011d12c29cdc6c0a5009a22380fc8618ca5e5",
-      "published_sha256": "b846fb5a7bbf359cebf71bbd73b1c8b855692334a8c13fc332235dd5f4fd5b47"
-    },
-    {
-      "path": "Gateway/pyinstaller_hooks/pre_find_module_path/hook-tkinter.py",
-      "source_blob_sha": "3c14be1ea215f11775f18f64c721e8b2e4c315f4",
-      "published_sha256": "898ceb4ab111f7a096880942f2371a17f6c91a5c168e3f0445d06d062fe019bf"
-    },
-    {
-      "path": "Gateway/pilot_runtime.py",
-      "source_blob_sha": "c83d3d75eeeff0896fecda50f111407880465627",
-      "published_sha256": "929700bda73eade1036db2b795b6dd47183cfc9ff99e09eb9e3f0605764bd6b2"
-    },
-    {
-      "path": "Gateway/slam_recorded_video_validation.py",
-      "source_blob_sha": "7ca386c6e7872b48fa9f9e20f3fcb3f5bf7c62a1",
-      "published_sha256": "a74e0beead92e28589c2f564c7194c2a1176d3544f8c3235c9c21aaf09fb2af4"
-    },
-    {
-      "path": "Gateway/slam_visual_replay_validation.py",
-      "source_blob_sha": "62018ec2ba02b24b608a2b0e3a2ed6e55a250615",
-      "published_sha256": "243e6b61f68e54de9e58fd1fe99514428fdca5b3fd34b040575bc7a326fc1e2f"
-    },
-    {
-      "path": "Gateway/strike_gateway_dashboard.py",
-      "source_blob_sha": "da66ba5f7147a76175dabc6eb5ca7b89c4d6b143",
-      "published_sha256": "1fe051716f9dd016a87907775bf7f570aee2271b7d3626336578b32bd6527d42"
-    },
-    {
-      "path": "Gateway/strikerpc_control_gui.py",
-      "source_blob_sha": "cb9dad614d805d422674e2468ead687f4288f344",
-      "published_sha256": "eb47073f7db90c1d9ed571184445121d044646b5c1094cfa710a4e68d0711cb0"
-    },
-    {
-      "path": "Gateway/team_source_setup.py",
-      "source_blob_sha": "13405c0fe91d3c0a36a25bb4e38fe919415891f9",
-      "published_sha256": "be010e61e4ac4f9edf4fdaf415bce38da1dae6156c9a43bc7eb916c90c63fe79"
-    },
-    {
-      "path": "Gateway/vision_adapter.py",
-      "source_blob_sha": "99f190d734e8caababec98cca2ea36de3008b9ae",
-      "published_sha256": "960031d82b98dbd330157b6ee7ebebc4de6367670ab06ae849453d8b008d6e52"
-    },
-    {
-      "path": "Gateway/virtual_drone_test_rig.py",
-      "source_blob_sha": "428061889a32be615eba76254f50b4570127616f",
-      "published_sha256": "a35ed33619d3854e3111141ba649b9e3c705ecdb923ee3905f944375320ac505"
-    },
-    {
-      "path": "Gateway/tello_camera_calibration.py",
-      "source_blob_sha": "504c4bccdcbe33bf000827b98818946b524c44b8",
-      "published_sha256": "9b5be0dee7d99c0f9af2984d4294ec98bffb02c7583e1b016e14cd59f5698d71"
-    },
-    {
-      "path": "Gateway/strikerpc_launcher.py",
-      "source_blob_sha": "f8b8e9cde68a1eb11f74df48261d8588ce92fb23",
-      "published_sha256": "6de8e1d1e91a3c7c66a00efc753fbf9a9f64b3f34ea67d359a81bdfcce82c3e7"
-    },
-    {
-      "path": "Gateway/vision_replay_benchmark.py",
-      "source_blob_sha": "770e3a79316bed41b82291293938ba3132dadcc1",
-      "published_sha256": "d97a71f12155e82e086d46cbac39e367f492bb49d90b9dd80ab19ce52d1b61f7"
-    },
-    {
-      "path": "Gateway/vision_frame_tcp.py",
-      "source_blob_sha": "3770c6c54063498a1742350e6f55d400d5c4c015",
-      "published_sha256": "a3a78fcd4d82482676e87102fc6354219e1a927e9c13fd12a5259ee9cf8b3bb0"
-    },
-    {
-      "path": "Gateway/visual_map.py",
-      "source_blob_sha": "73fe2097603436a15d494a15c6e6f3aca25fb6f3",
-      "published_sha256": "85fcb8b01c2ef48a2c3cf0e4630e27753a836f3fa577a04247f3433fc5d5da16"
-    },
-    {
-      "path": "Gateway/wifi_runtime_autostart.py",
-      "source_blob_sha": "66d000ffb5d17dabb9bf4225609d0bac9b862421",
-      "published_sha256": "dad40afc1f807e4ae698664d85e835af80c46cd677ac90b14db2b36f7d7cab09"
-    },
-    {
-      "path": "Gateway/xr_control_adapter.py",
-      "source_blob_sha": "ccb5da9ca91ae06b5e13a47241cd3d4689afee19",
-      "published_sha256": "18b761400a7b8110d7bd256b962bddd66104105f5aeecf43f2c524b957b08918"
-    },
     {
       "path": "UnityClient/Assets/StrikerPC/Scripts/Control/ControlAuthorityLease.cs",
       "source_blob_sha": "aa7fcf702645ef5fb302e5aa73a9fcac4a9ecfce",
@@ -501,5 +316,10 @@
       "published_sha256": "e3e82abfe6da92d3ee0439cdd8706b6910cb6ec861866d95ae8f56dd45c92d08"
     }
   ],
-  "public_copy_modifications": []
+  "public_copy_modifications": [
+    {
+      "path": "Gateway/",
+      "change": "Excluded 37 Python gateway files from the current public branch."
+    }
+  ]
 }
